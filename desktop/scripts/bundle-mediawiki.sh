@@ -92,7 +92,7 @@ if [ ! -d "$TMH_DIR" ]; then
   COMPOSER_PHAR="$ROOT/.build/composer.phar"
   if [ ! -f "$COMPOSER_PHAR" ]; then
     echo "==> Downloading composer.phar..."
-    curl -sS -o "$COMPOSER_PHAR" https://getcomposer.org/download/latest-stable/composer.phar
+    curl --compressed -sS -o "$COMPOSER_PHAR" https://getcomposer.org/download/latest-stable/composer.phar
   fi
 
   PHP="$ROOT/resources/php/bin/php"
